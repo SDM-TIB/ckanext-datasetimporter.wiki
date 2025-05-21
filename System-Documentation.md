@@ -22,8 +22,8 @@ This tool helps:
 
 The plugin follows a **modular architecture** built around **CKAN’s extensibility system**. Below is an overview of the main components:
 
-![Architecture Diagram](path/to/your/architecture-image.png)  
-<!-- Replace the path above with the actual image path once uploaded -->
+![Architecture Diagram](![image](https://github.com/user-attachments/assets/87994cd3-b65e-494d-90cd-8edbc0916db3))  
+
 
 #### Key Components:
 
