@@ -1,5 +1,5 @@
 Welcome to the ckanext-datasetimporter wiki!
 
 In this wiki you have access to:
-1. System Documentation: 
+1. System Documentation: https://github.com/SDM-TIB/ckanext-datasetimporter/wiki/System-Documentation
 2. User Documentation: 
