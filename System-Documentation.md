@@ -307,4 +307,65 @@ These are the outcomes guaranteed after a successful plugin execution:
 
 - **Input and Output + Components and connections between them**
 
-<img src="https://github.com/user-attachments/assets/61592ffd-ddb6-4cd7-94b3-87f496c51ea5" width="600">
+<img src="https://github.com/user-attachments/assets/61592ffd-ddb6-4cd7-94b3-87f496c51ea5">
+
+## 10. Maintenance and Support
+
+### • Events requiring updates:
+
+- **New Input Format:**  
+  Support is currently limited to JSON files structured in a specific schema.  
+  If a new metadata schema or format (e.g., XML, YAML) is introduced, the plugin must be extended to parse and validate it.
+
+- **Change in CKAN Version/API:**  
+  If CKAN introduces breaking changes in its database schema, plugin API, or reindexing commands, compatibility updates will be necessary.
+
+- **Security Patches:**  
+  Any newly discovered vulnerabilities in the plugin logic (e.g., file upload handling or background processing) must trigger immediate maintenance.
+
+- **Violation of Pre-conditions:**
+  - Uploading non-ZIP formats.  
+  - Submitting malformed JSONs.  
+  - Unauthorized access attempts from non-admin users.
+
+- **Functional Requests:**
+  - Support for multilingual titles or richer metadata.  
+  - Adding dataset previews or statistics on import results.
+
+---
+
+### • Update Procedures:
+
+- **Codebase Update:**
+  - Pull the latest version from the GitHub repository:
+    ```bash
+    git pull origin main
+    ```
+  - Reinstall the plugin:
+    ```bash
+    pip install -e .
+    ```
+  - Restart CKAN:
+    ```bash
+    docker compose restart ckan
+    ```
+
+- **Schema Change Update:**
+  - Modify `insert.py` to accommodate new JSON structures.
+
+- **Form Input Change:**
+  - Update `form.html` and `form_logic.js` if the form inputs change.
+
+- **Template Update:**
+  - If the interface needs enhancements, update the templates in `templates/datasetimporter/`
+
+---
+
+### • Support Channels:
+
+- **Maintainer**: Samer Sakor  
+- **Affiliation**: TIB - SDM  
+- **Email**: [samer.sakor@tib.eu](mailto:samer.sakor@tib.eu)  
+- **GitHub issues**: [github.com/SDM-TIB/ckanext-datasetimporter/issues](https://github.com/SDM-TIB/ckanext-datasetimporter/issues)  
+- **Documentation**: `README.md` in plugin root directory
+
