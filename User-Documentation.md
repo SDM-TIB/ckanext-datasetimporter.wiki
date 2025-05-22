@@ -230,5 +230,5 @@ vi) **Check Import Status**
 
   -  **Email**: [samer.sakor@tib.eu](mailto:samer.sakor@tib.eu)  
   -  **GitHub issues**: [github.com/SDM-TIB/ckanext-datasetimporter/issues](https://github.com/SDM-TIB/ckanext-datasetimporter/issues)  
-  -  **Documentation**: `README.md` in plugin root directory
+  -  **Documentation**: [System Documentation](https://github.com/SDM-TIB/ckanext-datasetimporter/wiki/System-Documentation)
 
