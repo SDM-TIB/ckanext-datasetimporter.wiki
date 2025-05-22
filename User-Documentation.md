@@ -85,20 +85,20 @@ This method allows **Windows** users to develop and run CKAN plugins reliably in
 ```bash
 cd /srv/app/src
 git clone https://github.com/SDM-TIB/ckanext-datasetimporter.git
-
+```
 ### Step 2: Install the Plugin
 
 ```bash
 cd ckanext-datasetimporter
 pip install -e .
-
+```
 ### Step 3: Enable the Plugin in CKAN
 
 Edit your `ckan.ini` file (usually located at `/srv/app/ckan.ini` or `/etc/ckan/default/ckan.ini`) and add:
 
 ```ini
 ckan.plugins = datasetimporter
-
+```
 You can add it alongside other existing plugins, just separate by spaces.
 
 ### Step 4: Add Required Folders
@@ -108,7 +108,7 @@ Make sure the following directories exist:
 ```bash
 mkdir -p /srv/app/tmp
 mkdir -p /srv/app/src/ckanext-datasetimporter/ckanext/datasetimporter/LOG
-
+```
 ### Step 5: Add Interface Button
 
 To show the "DatasetImporter" button in the UI, overwrite this file:  
@@ -121,7 +121,7 @@ with the custom version provided in:
 
 ```bash
 docker compose restart ckan
-
+```
 ## 3. Getting Started
 
 - **Launching the Plugin**:
