@@ -232,3 +232,22 @@ vi) **Check Import Status**
   -  **GitHub issues**: [github.com/SDM-TIB/ckanext-datasetimporter/issues](https://github.com/SDM-TIB/ckanext-datasetimporter/issues)  
   -  **Documentation**: [System Documentation](https://github.com/SDM-TIB/ckanext-datasetimporter/wiki/System-Documentation)
 
+## 6. Appendices
+
+- **Glossary**:
+
+| Term              | Definition                                                                 |
+|-------------------|---------------------------------------------------------------------------|
+| **CKAN**          | An open-source data management system used to publish, share, and manage datasets. |
+| **Plugin**        | A modular extension to CKAN that adds specific functionality.              |
+| **Sysadmin**      | A CKAN system administrator with full access privileges.                  |
+| **Dataset**       | A collection of metadata and resources (e.g., files, links) published in CKAN. |
+| **JSON**          | JavaScript Object Notation – a structured data format used to represent metadata. |
+| **ZIP**           | A compressed file format used to package multiple JSON files for import.   |
+| **Organization**  | A grouping entity in CKAN that owns datasets and manages permissions.      |
+| **Prefix**        | A string added at the beginning of each dataset name to ensure uniqueness. |
+| **Repository Name** | A descriptive label for the dataset source (e.g., “Eurostat 2024”).     |
+| **Task ID**       | A unique identifier generated per import to track processing status.       |
+| **Blueprint (Flask)** | A modular routing component used in CKAN to register custom routes (e.g., `/datasetimporter`). |
+| **Status Page**   | A CKAN web page that displays real-time or static updates about the dataset import process. |
+| **LOG Directory** | A folder (`LOG/`) inside the plugin where import logs and errors are written. |
